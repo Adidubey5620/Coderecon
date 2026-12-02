@@ -13,7 +13,7 @@ class GeminiService:
         self.api_key = os.getenv("GOOGLE_API_KEY")
         self.client = None
         # self.model_id = "gemini-2.5-flash"
-        self.model_id = "gemini-1.5-flash"
+        self.model_id = "gemini-3-flash-preview"
         self._initialize_client()
     
     def _initialize_client(self):
